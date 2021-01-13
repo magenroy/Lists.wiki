@@ -42,7 +42,7 @@ Montague Dawson
 
 Mark Rothko
 * Untitled 1929
-* Untitled 1945 (https://www.wikiart.org/en/mark-rothko/all-works#!%23filterName:all-paintings-chronologically,resultType:masonry)
+* Untitled 1945 (https://www.wikiart.org/en/mark-rothko/not_detected_242121)
 
 Kandinsky
 * Composition VI
