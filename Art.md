@@ -65,3 +65,14 @@ Kandinsky
 Marion Kavanaugh Wachtel
 * Indian Summer
 * Mount Whitney
+
+Manuel Fernández García
+* Vista de la Giralda desde un jardín sevillano
+* Patio sevillano
+* Vista desde el patio
+* Pueblo en primavera
+
+Manuel García y Rodriguez
+* Jardines del Alcazar
+* Patio interior
+* Patio con niños
