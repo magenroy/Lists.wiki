@@ -76,3 +76,6 @@ Manuel García y Rodriguez
 * Jardines del Alcazar
 * Patio interior
 * Patio con niños
+
+Mary Cassat
+* Woman Reading in a Garden
