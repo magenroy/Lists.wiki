@@ -21,6 +21,7 @@ Berthe Morisot
 * Au bal
 * Dans la salle a manger
 * Eugene Manet on the Isle of Wight
+* Le jardin à Bougival
 
 Sorolla
 * Sewing the sail
@@ -76,3 +77,6 @@ Manuel García y Rodriguez
 * Jardines del Alcazar
 * Patio interior
 * Patio con niños
+
+Hans Thoma
+* Forest meadow (1876)
