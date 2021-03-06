@@ -80,3 +80,6 @@ Manuel García y Rodriguez
 
 Hans Thoma
 * Forest meadow (1876)
+
+Mary Cassat
+* Woman Reading in a Garden
