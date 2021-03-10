@@ -22,6 +22,7 @@ Berthe Morisot
 * Dans la salle a manger
 * Eugene Manet on the Isle of Wight
 * Le jardin à Bougival
+* Dans le parc
 
 Sorolla
 * Sewing the sail
