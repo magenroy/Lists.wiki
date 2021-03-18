@@ -23,6 +23,7 @@ Berthe Morisot
 * Eugene Manet on the Isle of Wight
 * Le jardin à Bougival
 * Dans le parc
+* La leçon dans le jardin
 
 Sorolla
 * Sewing the sail
