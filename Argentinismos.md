@@ -1,6 +1,6 @@
 * Qué sé yo
 * Cortito y al pie
-* Cabeza de termos
+* Cabeza de termo
 * Boludo, boludez, boludeces
 * ¿Qué onda ---?
 * Embole
