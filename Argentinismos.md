@@ -1,11 +1,11 @@
 * Qué sé yo
 * Cortito y al pie
-* Cabeza de termo
-* Boludez, boludeces
+* Cabeza de termos
+* Boludo, boludez, boludeces
 * ¿Qué onda ---?
 * Embole
 * Remar en dulce de leche
 * Ya fue
 * Fiaca
 * Vivir adentro de un Tupper
-* Posta
+* (decir una/la) posta
