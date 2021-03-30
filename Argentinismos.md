@@ -11,3 +11,7 @@
 * (decir una/la) posta
 * Viaje de ida (?)
 * Cancherx
+* Chabón(a)
+* Viaje de ida
+    * (en el sentido de no hay vuelta)
+    * eg algo inagotable
