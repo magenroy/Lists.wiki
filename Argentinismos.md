@@ -15,3 +15,4 @@
 * Viaje de ida
     * (en el sentido de no hay vuelta)
     * eg algo inagotable
+* meterse en una camisa de once varas
