@@ -17,3 +17,6 @@
     * eg algo inagotable
 * meterse en una camisa de once varas
 * Ser unx _chanta_
+* Chamullar
+    * Chamullarse a alguien: flirt
+    * "Chamullo" (estiramiento de la realidad un poco)
