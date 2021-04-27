@@ -20,3 +20,4 @@
 * Chamullar, chamullo
     * estiramiento de la realidad un poco
     * Chamullarse a alguien: flirt
+* Cagada
