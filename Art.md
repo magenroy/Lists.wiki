@@ -13,6 +13,7 @@ Renoir
 * Sentier dans le bois
 
 Ivan Aivazovsky
+* Ялта. Горы ночью
 
 Heinrich Campendonk
 * Bucolic Landscape
@@ -86,3 +87,6 @@ Hans Thoma
 
 Mary Cassat
 * Woman Reading in a Garden
+
+Franz Richard Unterberger
+* The Grand Canal, Venice
