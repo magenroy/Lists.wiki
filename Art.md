@@ -15,6 +15,10 @@ Renoir
 Ivan Aivazovsky
 * Ялта. Горы ночью
 
+Iosif Krachkovsky
+* Tree in blossom, Crimea
+* Countryside scene
+
 Heinrich Campendonk
 * Bucolic Landscape
 
