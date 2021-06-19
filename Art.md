@@ -94,3 +94,6 @@ Mary Cassat
 
 Franz Richard Unterberger
 * The Grand Canal, Venice
+
+Gustav Bauernfeind
+* The Gate of the Great Umayyad Mosque
