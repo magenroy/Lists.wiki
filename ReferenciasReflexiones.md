@@ -7,3 +7,11 @@
 * Realidad-imaginación
 	* "Las Ruinas Circulares" (Borges)
 	* "El Sur" (Borges)
+
+* Identidad
+	* "Borges y yo" (Borges)
+
+* Indepencia cultural en hispanoamérica
+	* _Facundo_ de DFS
+	* "Autonomia cultural de la América" de Bello
+	* "Gramática castellana" de Bello
