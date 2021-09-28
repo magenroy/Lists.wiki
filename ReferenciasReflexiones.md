@@ -7,6 +7,7 @@
 * Realidad-imaginación
 	* "Las Ruinas Circulares" (Borges)
 	* "El Sur" (Borges)
+	* _Facundo_ (Sarmiento)
 
 * Identidad
 	* "Borges y yo" (Borges)
