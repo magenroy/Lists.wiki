@@ -8,6 +8,7 @@
 	* "Las Ruinas Circulares" (Borges)
 	* "El Sur" (Borges)
 	* _Facundo_ (Sarmiento)
+	* "Continuidad de los parques" (Cortázar)
 
 * Identidad
 	* "Borges y yo" (Borges)
