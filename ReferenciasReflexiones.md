@@ -12,6 +12,11 @@
 * Identidad
 	* "Borges y yo" (Borges)
 
+*
+	* "Del rigor en la ciencia"
+	* "El Aleph"
+	* "Funes el memorioso"
+
 * Indepencia cultural en hispanoamérica
 	* _Facundo_ de DFS
 	* "Autonomia cultural de la América" de Bello
