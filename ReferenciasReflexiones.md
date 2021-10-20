@@ -24,3 +24,7 @@
 	* _Facundo_ de DFS
 	* "Autonomia cultural de la América" de Bello
 	* "Gramática castellana" de Bello
+
+* Denotación-conotación
+	* _Teatro do Oprimido e oturas poéticas políticas_ (1974) (Augusto Boal)
+	  (pelo menos coisas na página 159)
