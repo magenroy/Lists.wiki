@@ -1,6 +1,7 @@
 Claude Monet
 * Le Jardin Fleuri
 * La maison de l'artiste à Giverny
+* Le bassin aux nympheas
 
 Francisco Iturrino
 * Manolas
@@ -11,6 +12,7 @@ Renoir
 * Le jeu de balles
 * Jeunes filles dans un paysage
 * Sentier dans le bois
+* L'estaque
 
 Ivan Aivazovsky
 * Ялта. Горы ночью
@@ -99,3 +101,7 @@ Gustav Bauernfeind
 * The Gate of the Great Umayyad Mosque
 
 Sayonara Brasil
+* Orquidea sobre azul
+* Maçãs brancas
+* Borboleta no campo
+* Beija-flores
