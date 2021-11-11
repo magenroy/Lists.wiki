@@ -32,6 +32,9 @@ Berthe Morisot
 * Dans le parc
 * La leçon dans le jardin
 
+Edouard Manet
+* The Painter's Garden, 1881
+
 Sorolla
 * Sewing the sail
 * Jardín de la casa Sorolla
@@ -107,3 +110,12 @@ Sayonara Brasil
 * Maçãs brancas
 * Borboleta no campo
 * Beija-flores
+
+Nandita Richie
+* Red Flowers
+
+Miki de Goodaboom
+* White Wonders
+
+Anna Krivtsova
+* Cosmos Flowers
