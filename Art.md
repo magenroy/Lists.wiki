@@ -57,6 +57,7 @@ Mark Rothko
 Kandinsky
 * Composition VI
 * Composition VII
+* Composition VIII
 * Improvisation (Deluge)
 * Painting with green center
 * Kochel: Waterfall I
@@ -71,6 +72,7 @@ Kandinsky
 * Small dream in red
 * Dominant curve
 * Ancient Russia
+* Graceful ascent
 
 Marion Kavanaugh Wachtel
 * Indian Summer
