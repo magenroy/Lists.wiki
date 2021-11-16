@@ -28,3 +28,7 @@
 * Denotación-conotación
 	* _Teatro do Oprimido e oturas poéticas políticas_ (1974) (Augusto Boal)
 	  (pelo menos coisas na página 159)
+
+* ?
+	* "Ataduras" de Ana María Shua
+		* pensar en zeugma
