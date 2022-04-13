@@ -3,7 +3,7 @@
 	* "Pierre Mennard, autor de Quijote" (Borges)
 	* "Examen de la obra de Herbert Quain" (Borges)
 	* _Dom Casmurro_ (Machado de Assis)
-	* _Teatro do Oprimido e oturas poéticas políticas_ (1974) (Augusto Boal)
+	* _Teatro do Oprimido e outras poéticas políticas_ (1974) (Augusto Boal)
 	  (pelo menos coisas na página 141)
 
 * Realidad-imaginación

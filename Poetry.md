@@ -1,0 +1,7 @@
+* somewhere i have never travelled,gladly beyond (Cummings)
+* The Sweater of Vladimir Ussachevsky (John Haines)
+* La lluvia (Borges)
+* Baci (Marino)
+* L'infinito (Leopardi)
+* Fratelli (Ungaretti)
+* Cigola la carrucola del pozzo (Montale)
